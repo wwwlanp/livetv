@@ -1,0 +1,37 @@
+{
+  "version_seq": 1798755525,
+  "issued_at": 1798755890,
+  "release": {
+    "latest_version": "1.0",
+    "latest_code": 1,
+    "min_supported_code": 100,
+    "force_update": false,
+    "changelog": "",
+    "apk_urls": [
+      "https://mplog.tushepy.com/uploads/pkg/pkg-1.0-347060a33caf.apk",
+      "https://sgapi.freepy.cc/uploads/pkg/pkg-1.0-347060a33caf.apk"
+    ],
+    "apk_sha256": "347060a33caf8b6b84e0df7f5da79a41c03add87c0a6c8a14852ddbdd2661ec3"
+  },
+  "routing": {
+    "ota_mirrors": [
+      "https://sgapi.freepy.cc/manifest.json",
+      "https://gcore.jsdelivr.net/gh/wwwlanp/livetv@osc/assets/cfg.json",
+      "https://fastly.jsdelivr.net/gh/wwwlanp/livetv@osc/assets/cfg.json",
+      "https://raw.githubusercontent.com/wwwlanp/livetv/osc/assets/cfg.json"
+    ],
+    "auth_endpoints": [
+      "https://sgapi.freepy.cc"
+    ],
+    "play_endpoints": [
+      "https://sgapi.freepy.cc"
+    ],
+    "mp_qr_urls": []
+  },
+  "security": {
+    "ecdh_kid": "k202612",
+    "ecdh_server_pub_b64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE3gInrAgY1e+uAc9moK4MKI23Y7lCQiOHAJpP/cXde1LlzzmGfGmPNQtJAcVifzuczbekSiIAzyBLcXm0t4svTg==",
+    "spki_pins": []
+  },
+  "signature": "Hum2sbYAZjvTgVPzacCEFjCfstvYB50tYWiAqOskmrBbCPu7XlEHnJcmv6lG9ne3izV3y84aoaf4totaJdZUBQ=="
+}
