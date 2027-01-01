@@ -1,17 +1,17 @@
 {
-  "version_seq": 1798755525,
-  "issued_at": 1798755890,
+  "version_seq": 1798755526,
+  "issued_at": 1798789874,
   "release": {
     "latest_version": "1.0",
-    "latest_code": 1,
+    "latest_code": 100,
     "min_supported_code": 100,
     "force_update": false,
     "changelog": "",
     "apk_urls": [
-      "https://mplog.tushepy.com/uploads/pkg/pkg-1.0-347060a33caf.apk",
-      "https://sgapi.freepy.cc/uploads/pkg/pkg-1.0-347060a33caf.apk"
+      "https://mplog.tushepy.com/uploads/pkg/pkg-1.0-23452581211d.apk",
+      "https://sgapi.freepy.cc/uploads/pkg/pkg-1.0-23452581211d.apk"
     ],
-    "apk_sha256": "347060a33caf8b6b84e0df7f5da79a41c03add87c0a6c8a14852ddbdd2661ec3"
+    "apk_sha256": "23452581211d291f0aaf939dc073af70ad42bb34548d7b56ae94896a38ea8671"
   },
   "routing": {
     "ota_mirrors": [
@@ -33,5 +33,5 @@
     "ecdh_server_pub_b64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE3gInrAgY1e+uAc9moK4MKI23Y7lCQiOHAJpP/cXde1LlzzmGfGmPNQtJAcVifzuczbekSiIAzyBLcXm0t4svTg==",
     "spki_pins": []
   },
-  "signature": "Hum2sbYAZjvTgVPzacCEFjCfstvYB50tYWiAqOskmrBbCPu7XlEHnJcmv6lG9ne3izV3y84aoaf4totaJdZUBQ=="
+  "signature": "w8x4qHvXU8TT9PYUStjy9j/KwrFEmDndUHIag8sWsjsnO+1/hSsUME5eEguM98Qv2CXoWgh4UGC92Zwjn2fMBg=="
 }
