@@ -1,9 +1,9 @@
 {
-  "version_seq": 1798755527,
-  "issued_at": 1798792450,
+  "version_seq": 1798755528,
+  "issued_at": 1798792529,
   "release": {
-    "latest_version": "1.0",
-    "latest_code": 100,
+    "latest_version": "1.0.1",
+    "latest_code": 101,
     "min_supported_code": 100,
     "force_update": true,
     "changelog": "",
@@ -33,5 +33,5 @@
     "ecdh_server_pub_b64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE3gInrAgY1e+uAc9moK4MKI23Y7lCQiOHAJpP/cXde1LlzzmGfGmPNQtJAcVifzuczbekSiIAzyBLcXm0t4svTg==",
     "spki_pins": []
   },
-  "signature": "h+fH4bvOMggd5DtC2SYItkM57NmJ/GXJYEPwPT/JjqxmyQ7TFIA9c3pHa4gwivyH/FFwTe+nEMtHOpCOb1HvDg=="
+  "signature": "c74cKkX+WadPBFhD7kDeoWiMGCun3Jo3BcHzTfNXLg5YARtKLAzgx2CMhnSHEEaFaj0FhTKHnt6IP7GX1p/ACQ=="
 }
