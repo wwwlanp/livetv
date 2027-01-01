@@ -1,11 +1,11 @@
 {
-  "version_seq": 1798755529,
-  "issued_at": 1798799119,
+  "version_seq": 1798755530,
+  "issued_at": 1798799187,
   "release": {
-    "latest_version": "1.0.1",
-    "latest_code": 101,
+    "latest_version": "1.0",
+    "latest_code": 100,
     "min_supported_code": 100,
-    "force_update": true,
+    "force_update": false,
     "changelog": "",
     "apk_urls": [
       "https://mplog.tushepy.com/uploads/pkg/pkg-1.0-23452581211d.apk",
@@ -52,5 +52,5 @@
     "ecdh_server_pub_b64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE3gInrAgY1e+uAc9moK4MKI23Y7lCQiOHAJpP/cXde1LlzzmGfGmPNQtJAcVifzuczbekSiIAzyBLcXm0t4svTg==",
     "spki_pins": []
   },
-  "signature": "kMVKwSPa4gvTpxHqh1GNzGrKkH8pXie0KGQsSJg8QxSSCdGxBt00S1rQj4uYb4DGrqBUmy8EQ8OxZh/vk7r9Bg=="
+  "signature": "XsiU0gAZLrtmcXOYIWHH+trz14b3x9yOty8lVqT4zwkhFeju64BvDIRgYApvPV9U/IhhWmF/coiZoYAHNj1NCg=="
 }
